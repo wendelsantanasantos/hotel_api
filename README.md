@@ -175,7 +175,7 @@ Quando há conflito, a API retorna status `409 Conflict` com uma mensagem inform
 
 ### CRUD completo além do escopo pedido
 
-O desafio solicitava apenas o CRUD de quartos e um endpoint de criação de reservas. Optei por implementar o CRUD completo também para hotéis e reservas, visando entregar um sistema mais coeso e demonstrar compreensão da arquitetura REST. Essa decisão foi tomada após garantir que os requisitos obrigatórios estavam funcionando corretamente.
+O desafio solicitava apenas o CRUD de quartos e um endpoint de criação de reservas. Optei por implementar o CRUD completo também para hotéis e reservas, visando entregar um sistema mais completo.
 
 ### Documentação com Scramble
 
@@ -204,7 +204,7 @@ Alguns campos dos arquivos XML originais foram adaptados para melhorar a modelag
 
 ## Aprendizado
 
-Este desafio representou um aprendizado significativo. O projeto foi desenvolvido com conhecimento prévio limitado ou nenhum sobre Laravel, PHP orientado a objetos e ferramentas como o Scramble. Cada decisão técnica foi tomada com base em pesquisa na documentação oficial e compreensão dos conceitos envolvidos, o que tornou o processo tanto desafiador quanto enriquecedor.
+Este desafio representou um aprendizado significativo. O projeto foi desenvolvido com conhecimento prévio limitado sobre Laravel, PHP orientado a objetos e ferramentas como o Scramble. Cada decisão técnica foi tomada com base em pesquisa na documentação oficial e compreensão dos conceitos envolvidos, o que tornou o processo tanto desafiador quanto enriquecedor.
 
 ---
 
